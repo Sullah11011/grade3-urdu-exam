@@ -2,7 +2,7 @@
    Nothing secret belongs here: every visitor can read this file. */
 window.EXAM_CONFIG = {
   // Paste your Google Apps Script web app address between the quotes. It ends in /exec
-  apiUrl: 'https://script.google.com/macros/s/AKfycbw4qSVvloPAYC6cK1TobQCCT7YO-iaIro4YOc9MB9iRRnUH4WMWk6iH9m45nm7CrQbc/exec',
+  apiUrl:'https://script.google.com/macros/s/AKfycbzOhuoJ-WN6mSA3pIfB4RDidrkP9FWPpLe5hWW0gWV5Z8ARkUxtTK482CaJbCgNaJLG4A/exec',
   // Optional: your school name, shown at the top of the pages.
   schoolName: 'JAADA SCHOOL BHALWAL'
 };
