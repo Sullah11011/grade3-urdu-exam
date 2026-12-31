@@ -4,7 +4,7 @@ window.EXAM_CONFIG = {
   // Paste your Google Apps Script web app address between the quotes. It ends in /exec
   apiUrl: 'https://script.google.com/macros/s/AKfycbw4qSVvloPAYC6cK1TobQCCT7YO-iaIro4YOc9MB9iRRnUH4WMWk6iH9m45nm7CrQbc/exec',
   // Optional: your school name, shown at the top of the pages.
-  schoolName: ''
+  schoolName: 'JAADA SCHOOL BHALWAL'
 };
 
 /* ---- Do not edit below this line ---- */
